@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Trademark notice for Mailjet (no logo: the terms of service forbid using the Sinch Email name or logo without written consent)
@@ -46,6 +48,7 @@ the notes of the version's GitHub Release.
   button succeeds.
 - Addresses masked in the logs; no key, subject or text logged or kept.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-mailjet/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-mailjet/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-mailjet/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-mailjet/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-mailjet/releases/tag/v0.1.1
