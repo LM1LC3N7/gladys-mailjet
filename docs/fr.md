@@ -98,3 +98,5 @@ de la dernière heure, la pause et l’empreinte des clés refusées.
   de scène.
 - Les e-mails ne sont pas reçus : c’est un canal d’envoi seul.
 - Les quotas d’envoi de votre forfait Mailjet s’appliquent en plus du plafond horaire.
+
+Mailjet et son logo sont des marques de leur titulaire (Mailjet fait partie du groupe Sinch). Cette intégration est non officielle, sans lien avec Mailjet ni Sinch, ni approuvée par eux.

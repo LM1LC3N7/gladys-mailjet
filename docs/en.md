@@ -90,3 +90,5 @@ and the fingerprint of refused keys.
 - Plain text only (the Markdown of Gladys messages is sent as is); one recipient per scene action.
 - E-mails are not received: this is a send-only channel.
 - Mailjet sending quotas of your plan apply on top of the hourly limit.
+
+Mailjet and its logo are trademarks of their respective owner (Mailjet is part of the Sinch group). This integration is unofficial and is not affiliated with, endorsed or sponsored by Mailjet or Sinch.

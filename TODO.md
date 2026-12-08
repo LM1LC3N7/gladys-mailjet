@@ -103,3 +103,4 @@
   dotted domain); masked in the logs as `j***@e***.com`; the Test result
   shows the sender masked too. Subjects lose their line breaks (no header
   injection) and are cut at 200 characters; bodies at 20,000.
+- 2026-12-08 — Logo: forbidden; https://www.mailjet.com/legal/terms/ section 12 (Publicity, use of marks): the Sinch Email name or logo may not be used without prior written consent (Sinch Email comprises Mailgun, Mailjet, Email on Acid); legal entity not read (footer: 'Copyright 2026 Mailjet'), so 'their respective owner' replaces the former 'Mailjet SAS' of THIRD_PARTY_NOTICES (not sourced).
